@@ -1,6 +1,6 @@
 # BİTTİ — Proje sonlandırıldı
 
-26 Kasım 2026 itibarıyla bu projenin geliştirilmesinden vazgeçilmiştir. Depo herkese açık olarak mevcut kod ve çalışma geçmişini korumak için bırakılmıştır. Aktif üretim hizmeti veya bakım taahhüdü yoktur. Aşağıdaki bilgiler geçmiş geliştirme durumunu anlatır.
+26 Kasım 2026 itibarıyla proje iptal edilmiştir ve artık kullanılmayacaktır. Geliştirme, canlı çalışma ve bakım sonlandırılmıştır. Depo yalnızca kod ve çalışma geçmişini korumak için açık bırakılmıştır; aşağıdaki kurulum ve operasyon notları tarihsel bilgidir, projeyi yeniden etkinleştirme talimatı değildir.
 
 ---
 
