@@ -1,7 +1,5 @@
 name: Open Prices observation pilot
 on:
-  schedule:
-    - cron: '23 */2 * * *'
   workflow_dispatch:
 permissions:
   contents: read
