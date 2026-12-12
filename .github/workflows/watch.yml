@@ -1,7 +1,5 @@
 name: Watch prices and coupon feeds
 on:
-  schedule:
-    - cron: '7,37 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
