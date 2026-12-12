@@ -1,7 +1,5 @@
 name: Daily Turkish status
 on:
-  schedule:
-    - cron: '13 6 * * *'
   workflow_dispatch:
 permissions:
   contents: read
